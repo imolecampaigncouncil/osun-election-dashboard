@@ -1,0 +1,2039 @@
+[
+  {
+    "year": 2018,
+    "lga": "ATAKUMOSA EAST",
+    "party": "APC",
+    "votes": 7073,
+    "registered_voters": 35657
+  },
+  {
+    "year": 2018,
+    "lga": "ATAKUMOSA EAST",
+    "party": "PDP",
+    "votes": 5218,
+    "registered_voters": 35657
+  },
+  {
+    "year": 2018,
+    "lga": "ATAKUMOSA EAST",
+    "party": "SDP",
+    "votes": 2140,
+    "registered_voters": 35657
+  },
+  {
+    "year": 2018,
+    "lga": "ATAKUMOSA EAST",
+    "party": "ADP",
+    "votes": 629,
+    "registered_voters": 35657
+  },
+  {
+    "year": 2018,
+    "lga": "ATAKUMOSA EAST",
+    "party": "ADC",
+    "votes": 60,
+    "registered_voters": 35657
+  },
+  {
+    "year": 2018,
+    "lga": "ATAKUMOSA WEST",
+    "party": "APC",
+    "votes": 5019,
+    "registered_voters": 32576
+  },
+  {
+    "year": 2018,
+    "lga": "ATAKUMOSA WEST",
+    "party": "PDP",
+    "votes": 5401,
+    "registered_voters": 32576
+  },
+  {
+    "year": 2018,
+    "lga": "ATAKUMOSA WEST",
+    "party": "SDP",
+    "votes": 1570,
+    "registered_voters": 32576
+  },
+  {
+    "year": 2018,
+    "lga": "ATAKUMOSA WEST",
+    "party": "ADP",
+    "votes": 718,
+    "registered_voters": 32576
+  },
+  {
+    "year": 2018,
+    "lga": "AYEDAADE",
+    "party": "APC",
+    "votes": 10861,
+    "registered_voters": 60177
+  },
+  {
+    "year": 2018,
+    "lga": "AYEDAADE",
+    "party": "PDP",
+    "votes": 9836,
+    "registered_voters": 60177
+  },
+  {
+    "year": 2018,
+    "lga": "AYEDAADE",
+    "party": "SDP",
+    "votes": 2967,
+    "registered_voters": 60177
+  },
+  {
+    "year": 2018,
+    "lga": "AYEDAADE",
+    "party": "ADP",
+    "votes": 1645,
+    "registered_voters": 60177
+  },
+  {
+    "year": 2018,
+    "lga": "AYEDAADE",
+    "party": "ADC",
+    "votes": 145,
+    "registered_voters": 60177
+  },
+  {
+    "year": 2018,
+    "lga": "AYEDIRE",
+    "party": "APC",
+    "votes": 5474,
+    "registered_voters": 32242
+  },
+  {
+    "year": 2018,
+    "lga": "AYEDIRE",
+    "party": "PDP",
+    "votes": 5133,
+    "registered_voters": 32242
+  },
+  {
+    "year": 2018,
+    "lga": "AYEDIRE",
+    "party": "SDP",
+    "votes": 2396,
+    "registered_voters": 32242
+  },
+  {
+    "year": 2018,
+    "lga": "AYEDIRE",
+    "party": "ADP",
+    "votes": 1642,
+    "registered_voters": 32242
+  },
+  {
+    "year": 2018,
+    "lga": "AYEDIRE",
+    "party": "ADC",
+    "votes": 144,
+    "registered_voters": 32242
+  },
+  {
+    "year": 2018,
+    "lga": "BOLUWADURO",
+    "party": "APC",
+    "votes": 3843,
+    "registered_voters": 39620
+  },
+  {
+    "year": 2018,
+    "lga": "BOLUWADURO",
+    "party": "PDP",
+    "votes": 3779,
+    "registered_voters": 39620
+  },
+  {
+    "year": 2018,
+    "lga": "BOLUWADURO",
+    "party": "SDP",
+    "votes": 1766,
+    "registered_voters": 39620
+  },
+  {
+    "year": 2018,
+    "lga": "BOLUWADURO",
+    "party": "ADP",
+    "votes": 858,
+    "registered_voters": 39620
+  },
+  {
+    "year": 2018,
+    "lga": "BORIPE",
+    "party": "APC",
+    "votes": 11655,
+    "registered_voters": 57397
+  },
+  {
+    "year": 2018,
+    "lga": "BORIPE",
+    "party": "PDP",
+    "votes": 6892,
+    "registered_voters": 57397
+  },
+  {
+    "year": 2018,
+    "lga": "BORIPE",
+    "party": "SDP",
+    "votes": 2730,
+    "registered_voters": 57397
+  },
+  {
+    "year": 2018,
+    "lga": "BORIPE",
+    "party": "ADP",
+    "votes": 1137,
+    "registered_voters": 57397
+  },
+  {
+    "year": 2018,
+    "lga": "BORIPE",
+    "party": "ADC",
+    "votes": 137,
+    "registered_voters": 57397
+  },
+  {
+    "year": 2018,
+    "lga": "EDE NORTH",
+    "party": "APC",
+    "votes": 7025,
+    "registered_voters": 59676
+  },
+  {
+    "year": 2018,
+    "lga": "EDE NORTH",
+    "party": "PDP",
+    "votes": 18745,
+    "registered_voters": 59676
+  },
+  {
+    "year": 2018,
+    "lga": "EDE NORTH",
+    "party": "SDP",
+    "votes": 1382,
+    "registered_voters": 59676
+  },
+  {
+    "year": 2018,
+    "lga": "EDE NORTH",
+    "party": "ADP",
+    "votes": 758,
+    "registered_voters": 59676
+  },
+  {
+    "year": 2018,
+    "lga": "EDE NORTH",
+    "party": "ADC",
+    "votes": 89,
+    "registered_voters": 59676
+  },
+  {
+    "year": 2018,
+    "lga": "EDE SOUTH",
+    "party": "APC",
+    "votes": 4512,
+    "registered_voters": 46887
+  },
+  {
+    "year": 2018,
+    "lga": "EDE SOUTH",
+    "party": "PDP",
+    "votes": 16693,
+    "registered_voters": 46887
+  },
+  {
+    "year": 2018,
+    "lga": "EDE SOUTH",
+    "party": "SDP",
+    "votes": 855,
+    "registered_voters": 46887
+  },
+  {
+    "year": 2018,
+    "lga": "EDE SOUTH",
+    "party": "ADP",
+    "votes": 440,
+    "registered_voters": 46887
+  },
+  {
+    "year": 2018,
+    "lga": "EGBEDORE",
+    "party": "APC",
+    "votes": 7354,
+    "registered_voters": 42145
+  },
+  {
+    "year": 2018,
+    "lga": "EGBEDORE",
+    "party": "PDP",
+    "votes": 7231,
+    "registered_voters": 42145
+  },
+  {
+    "year": 2018,
+    "lga": "EGBEDORE",
+    "party": "SDP",
+    "votes": 3367,
+    "registered_voters": 42145
+  },
+  {
+    "year": 2018,
+    "lga": "EJIGBO",
+    "party": "APC",
+    "votes": 14779,
+    "registered_voters": 63652
+  },
+  {
+    "year": 2018,
+    "lga": "EJIGBO",
+    "party": "PDP",
+    "votes": 11116,
+    "registered_voters": 63652
+  },
+  {
+    "year": 2018,
+    "lga": "EJIGBO",
+    "party": "SDP",
+    "votes": 4803,
+    "registered_voters": 63652
+  },
+  {
+    "year": 2018,
+    "lga": "IFE CENTRAL",
+    "party": "APC",
+    "votes": 6957,
+    "registered_voters": 106309
+  },
+  {
+    "year": 2018,
+    "lga": "IFE CENTRAL",
+    "party": "PDP",
+    "votes": 3200,
+    "registered_voters": 106309
+  },
+  {
+    "year": 2018,
+    "lga": "IFE CENTRAL",
+    "party": "SDP",
+    "votes": 20494,
+    "registered_voters": 106309
+  },
+  {
+    "year": 2018,
+    "lga": "IFE CENTRAL",
+    "party": "ADP",
+    "votes": 1053,
+    "registered_voters": 106309
+  },
+  {
+    "year": 2018,
+    "lga": "IFE CENTRAL",
+    "party": "ADC",
+    "votes": 194,
+    "registered_voters": 106309
+  },
+  {
+    "year": 2018,
+    "lga": "IFE EAST",
+    "party": "APC",
+    "votes": 8925,
+    "registered_voters": 79482
+  },
+  {
+    "year": 2018,
+    "lga": "IFE EAST",
+    "party": "PDP",
+    "votes": 6608,
+    "registered_voters": 79482
+  },
+  {
+    "year": 2018,
+    "lga": "IFE EAST",
+    "party": "SDP",
+    "votes": 17643,
+    "registered_voters": 79482
+  },
+  {
+    "year": 2018,
+    "lga": "IFE EAST",
+    "party": "ADP",
+    "votes": 509,
+    "registered_voters": 79482
+  },
+  {
+    "year": 2018,
+    "lga": "IFE EAST",
+    "party": "ADC",
+    "votes": 237,
+    "registered_voters": 79482
+  },
+  {
+    "year": 2018,
+    "lga": "IFE NORTH",
+    "party": "APC",
+    "votes": 6527,
+    "registered_voters": 52684
+  },
+  {
+    "year": 2018,
+    "lga": "IFE NORTH",
+    "party": "PDP",
+    "votes": 5486,
+    "registered_voters": 52684
+  },
+  {
+    "year": 2018,
+    "lga": "IFE NORTH",
+    "party": "SDP",
+    "votes": 5158,
+    "registered_voters": 52684
+  },
+  {
+    "year": 2018,
+    "lga": "IFE NORTH",
+    "party": "ADP",
+    "votes": 745,
+    "registered_voters": 52684
+  },
+  {
+    "year": 2018,
+    "lga": "IFE NORTH",
+    "party": "ADC",
+    "votes": 94,
+    "registered_voters": 52684
+  },
+  {
+    "year": 2018,
+    "lga": "IFE SOUTH",
+    "party": "APC",
+    "votes": 7223,
+    "registered_voters": 74967
+  },
+  {
+    "year": 2018,
+    "lga": "IFE SOUTH",
+    "party": "PDP",
+    "votes": 4872,
+    "registered_voters": 74967
+  },
+  {
+    "year": 2018,
+    "lga": "IFE SOUTH",
+    "party": "SDP",
+    "votes": 6151,
+    "registered_voters": 74967
+  },
+  {
+    "year": 2018,
+    "lga": "IFE SOUTH",
+    "party": "ADP",
+    "votes": 561,
+    "registered_voters": 74967
+  },
+  {
+    "year": 2018,
+    "lga": "IFE SOUTH",
+    "party": "ADC",
+    "votes": 136,
+    "registered_voters": 74967
+  },
+  {
+    "year": 2018,
+    "lga": "IFEDAYO",
+    "party": "APC",
+    "votes": 4512,
+    "registered_voters": 15993
+  },
+  {
+    "year": 2018,
+    "lga": "IFEDAYO",
+    "party": "PDP",
+    "votes": 3374,
+    "registered_voters": 15993
+  },
+  {
+    "year": 2018,
+    "lga": "IFEDAYO",
+    "party": "SDP",
+    "votes": 1377,
+    "registered_voters": 15993
+  },
+  {
+    "year": 2018,
+    "lga": "IFEDAYO",
+    "party": "ADP",
+    "votes": 176,
+    "registered_voters": 15993
+  },
+  {
+    "year": 2018,
+    "lga": "IFELODUN",
+    "party": "APC",
+    "votes": 9882,
+    "registered_voters": 68872
+  },
+  {
+    "year": 2018,
+    "lga": "IFELODUN",
+    "party": "PDP",
+    "votes": 12269,
+    "registered_voters": 68872
+  },
+  {
+    "year": 2018,
+    "lga": "IFELODUN",
+    "party": "SDP",
+    "votes": 1970,
+    "registered_voters": 68872
+  },
+  {
+    "year": 2018,
+    "lga": "IFELODUN",
+    "party": "ADP",
+    "votes": 2844,
+    "registered_voters": 68872
+  },
+  {
+    "year": 2018,
+    "lga": "IFELODUN",
+    "party": "ADC",
+    "votes": 236,
+    "registered_voters": 68872
+  },
+  {
+    "year": 2018,
+    "lga": "ILA",
+    "party": "APC",
+    "votes": 8403,
+    "registered_voters": 39188
+  },
+  {
+    "year": 2018,
+    "lga": "ILA",
+    "party": "PDP",
+    "votes": 8241,
+    "registered_voters": 39188
+  },
+  {
+    "year": 2018,
+    "lga": "ILA",
+    "party": "SDP",
+    "votes": 3134,
+    "registered_voters": 39188
+  },
+  {
+    "year": 2018,
+    "lga": "ILA",
+    "party": "ADP",
+    "votes": 183,
+    "registered_voters": 39188
+  },
+  {
+    "year": 2018,
+    "lga": "ILA",
+    "party": "ADC",
+    "votes": 96,
+    "registered_voters": 39188
+  },
+  {
+    "year": 2018,
+    "lga": "ILESA EAST",
+    "party": "APC",
+    "votes": 9790,
+    "registered_voters": 65745
+  },
+  {
+    "year": 2018,
+    "lga": "ILESA EAST",
+    "party": "PDP",
+    "votes": 8244,
+    "registered_voters": 65745
+  },
+  {
+    "year": 2018,
+    "lga": "ILESA EAST",
+    "party": "SDP",
+    "votes": 3620,
+    "registered_voters": 65745
+  },
+  {
+    "year": 2018,
+    "lga": "ILESA EAST",
+    "party": "ADC",
+    "votes": 188,
+    "registered_voters": 65745
+  },
+  {
+    "year": 2018,
+    "lga": "ILESA EAST",
+    "party": "ADP",
+    "votes": 1275,
+    "registered_voters": 65745
+  },
+  {
+    "year": 2018,
+    "lga": "ILESA WEST",
+    "party": "APC",
+    "votes": 7251,
+    "registered_voters": 60600
+  },
+  {
+    "year": 2018,
+    "lga": "ILESA WEST",
+    "party": "PDP",
+    "votes": 8268,
+    "registered_voters": 60600
+  },
+  {
+    "year": 2018,
+    "lga": "ILESA WEST",
+    "party": "SDP",
+    "votes": 2408,
+    "registered_voters": 60600
+  },
+  {
+    "year": 2018,
+    "lga": "ILESA WEST",
+    "party": "ADP",
+    "votes": 2363,
+    "registered_voters": 60600
+  },
+  {
+    "year": 2018,
+    "lga": "ILESA WEST",
+    "party": "ADC",
+    "votes": 127,
+    "registered_voters": 60600
+  },
+  {
+    "year": 2018,
+    "lga": "IREPODUN",
+    "party": "APC",
+    "votes": 6517,
+    "registered_voters": 46558
+  },
+  {
+    "year": 2018,
+    "lga": "IREPODUN",
+    "party": "PDP",
+    "votes": 8058,
+    "registered_voters": 46558
+  },
+  {
+    "year": 2018,
+    "lga": "IREPODUN",
+    "party": "SDP",
+    "votes": 4856,
+    "registered_voters": 46558
+  },
+  {
+    "year": 2018,
+    "lga": "IREPODUN",
+    "party": "ADP",
+    "votes": 2564,
+    "registered_voters": 46558
+  },
+  {
+    "year": 2018,
+    "lga": "IREPODUN",
+    "party": "ADC",
+    "votes": 158,
+    "registered_voters": 46558
+  },
+  {
+    "year": 2018,
+    "lga": "IREWOLE",
+    "party": "APC",
+    "votes": 10049,
+    "registered_voters": 61977
+  },
+  {
+    "year": 2018,
+    "lga": "IREWOLE",
+    "party": "PDP",
+    "votes": 13848,
+    "registered_voters": 61977
+  },
+  {
+    "year": 2018,
+    "lga": "IREWOLE",
+    "party": "SDP",
+    "votes": 1142,
+    "registered_voters": 61977
+  },
+  {
+    "year": 2018,
+    "lga": "IREWOLE",
+    "party": "ADP",
+    "votes": 2164,
+    "registered_voters": 61977
+  },
+  {
+    "year": 2018,
+    "lga": "ISOKAN",
+    "party": "APC",
+    "votes": 7297,
+    "registered_voters": 45903
+  },
+  {
+    "year": 2018,
+    "lga": "ISOKAN",
+    "party": "PDP",
+    "votes": 9048,
+    "registered_voters": 45903
+  },
+  {
+    "year": 2018,
+    "lga": "ISOKAN",
+    "party": "SDP",
+    "votes": 3460,
+    "registered_voters": 45903
+  },
+  {
+    "year": 2018,
+    "lga": "ISOKAN",
+    "party": "ADP",
+    "votes": 682,
+    "registered_voters": 45903
+  },
+  {
+    "year": 2018,
+    "lga": "ISOKAN",
+    "party": "ADC",
+    "votes": 56,
+    "registered_voters": 45903
+  },
+  {
+    "year": 2018,
+    "lga": "IWO",
+    "party": "APC",
+    "votes": 7644,
+    "registered_voters": 78120
+  },
+  {
+    "year": 2018,
+    "lga": "IWO",
+    "party": "PDP",
+    "votes": 6122,
+    "registered_voters": 78120
+  },
+  {
+    "year": 2018,
+    "lga": "IWO",
+    "party": "SDP",
+    "votes": 4153,
+    "registered_voters": 78120
+  },
+  {
+    "year": 2018,
+    "lga": "IWO",
+    "party": "ADP",
+    "votes": 16425,
+    "registered_voters": 78120
+  },
+  {
+    "year": 2018,
+    "lga": "IWO",
+    "party": "ADC",
+    "votes": 1164,
+    "registered_voters": 78120
+  },
+  {
+    "year": 2018,
+    "lga": "OBOKUN",
+    "party": "APC",
+    "votes": 7229,
+    "registered_voters": 45959
+  },
+  {
+    "year": 2018,
+    "lga": "OBOKUN",
+    "party": "PDP",
+    "votes": 10859,
+    "registered_voters": 45959
+  },
+  {
+    "year": 2018,
+    "lga": "OBOKUN",
+    "party": "SDP",
+    "votes": 1907,
+    "registered_voters": 45959
+  },
+  {
+    "year": 2018,
+    "lga": "OBOKUN",
+    "party": "ADP",
+    "votes": 663,
+    "registered_voters": 45959
+  },
+  {
+    "year": 2018,
+    "lga": "OBOKUN",
+    "party": "ADC",
+    "votes": 106,
+    "registered_voters": 45959
+  },
+  {
+    "year": 2018,
+    "lga": "ODO OTIN",
+    "party": "APC",
+    "votes": 9996,
+    "registered_voters": 57663
+  },
+  {
+    "year": 2018,
+    "lga": "ODO OTIN",
+    "party": "PDP",
+    "votes": 9879,
+    "registered_voters": 57663
+  },
+  {
+    "year": 2018,
+    "lga": "ODO OTIN",
+    "party": "SDP",
+    "votes": 2941,
+    "registered_voters": 57663
+  },
+  {
+    "year": 2018,
+    "lga": "ODO OTIN",
+    "party": "ADP",
+    "votes": 1112,
+    "registered_voters": 57663
+  },
+  {
+    "year": 2018,
+    "lga": "ODO OTIN",
+    "party": "ADC",
+    "votes": 1034,
+    "registered_voters": 57663
+  },
+  {
+    "year": 2018,
+    "lga": "OLA OLUWA",
+    "party": "APC",
+    "votes": 5025,
+    "registered_voters": 30786
+  },
+  {
+    "year": 2018,
+    "lga": "OLA OLUWA",
+    "party": "PDP",
+    "votes": 4026,
+    "registered_voters": 30786
+  },
+  {
+    "year": 2018,
+    "lga": "OLA OLUWA",
+    "party": "SDP",
+    "votes": 2104,
+    "registered_voters": 30786
+  },
+  {
+    "year": 2018,
+    "lga": "OLAOLUWA",
+    "party": "ADC",
+    "votes": 1408,
+    "registered_voters": 30786
+  },
+  {
+    "year": 2018,
+    "lga": "OLA OLUWA",
+    "party": "ADP",
+    "votes": 2194,
+    "registered_voters": 30786
+  },
+  {
+    "year": 2018,
+    "lga": "OLORUNDA",
+    "party": "APC",
+    "votes": 16254,
+    "registered_voters": 90110
+  },
+  {
+    "year": 2018,
+    "lga": "OLORUNDA",
+    "party": "PDP",
+    "votes": 9850,
+    "registered_voters": 90110
+  },
+  {
+    "year": 2018,
+    "lga": "OLORUNDA",
+    "party": "SDP",
+    "votes": 7061,
+    "registered_voters": 90110
+  },
+  {
+    "year": 2018,
+    "lga": "OLORUNDA",
+    "party": "ADP",
+    "votes": 1409,
+    "registered_voters": 90110
+  },
+  {
+    "year": 2018,
+    "lga": "OLORUNDA",
+    "party": "ADC",
+    "votes": 335,
+    "registered_voters": 90110
+  },
+  {
+    "year": 2018,
+    "lga": "ORIADE",
+    "party": "APC",
+    "votes": 9778,
+    "registered_voters": 54921
+  },
+  {
+    "year": 2018,
+    "lga": "ORIADE",
+    "party": "PDP",
+    "votes": 10109,
+    "registered_voters": 54921
+  },
+  {
+    "year": 2018,
+    "lga": "ORIADE",
+    "party": "SDP",
+    "votes": 2265,
+    "registered_voters": 54921
+  },
+  {
+    "year": 2018,
+    "lga": "ORIADE",
+    "party": "ADP",
+    "votes": 1224,
+    "registered_voters": 54921
+  },
+  {
+    "year": 2018,
+    "lga": "ORIADE",
+    "party": "ADC",
+    "votes": 109,
+    "registered_voters": 54921
+  },
+  {
+    "year": 2018,
+    "lga": "OROLU",
+    "party": "APC",
+    "votes": 5442,
+    "registered_voters": 31904
+  },
+  {
+    "year": 2018,
+    "lga": "OROLU",
+    "party": "PDP",
+    "votes": 7776,
+    "registered_voters": 31904
+  },
+  {
+    "year": 2018,
+    "lga": "OROLU",
+    "party": "SDP",
+    "votes": 2043,
+    "registered_voters": 31904
+  },
+  {
+    "year": 2018,
+    "lga": "OROLU",
+    "party": "ADP",
+    "votes": 388,
+    "registered_voters": 31904
+  },
+  {
+    "year": 2018,
+    "lga": "OROLU",
+    "party": "ADC",
+    "votes": 79,
+    "registered_voters": 31904
+  },
+  {
+    "year": 2018,
+    "lga": "OSOGBO",
+    "party": "APC",
+    "votes": 23379,
+    "registered_voters": 129853
+  },
+  {
+    "year": 2018,
+    "lga": "OSOGBO",
+    "party": "PDP",
+    "votes": 14499,
+    "registered_voters": 129853
+  },
+  {
+    "year": 2018,
+    "lga": "OSOGBO",
+    "party": "SDP",
+    "votes": 10188,
+    "registered_voters": 129853
+  },
+  {
+    "year": 2018,
+    "lga": "OSOGBO",
+    "party": "ADP",
+    "votes": 2478,
+    "registered_voters": 129853
+  },
+  {
+    "year": 2018,
+    "lga": "OSOGBO",
+    "party": "ADC",
+    "votes": 413,
+    "registered_voters": 129853
+  },
+  {
+    "year": 2022,
+    "lga": "ATAKUMOSA EAST",
+    "party": "PDP",
+    "votes": 6992,
+    "registered_voters": 41027
+  },
+  {
+    "year": 2022,
+    "lga": "ATAKUMOSA EAST",
+    "party": "APC",
+    "votes": 7449,
+    "registered_voters": 41027
+  },
+  {
+    "year": 2022,
+    "lga": "ATAKUMOSA EAST",
+    "party": "LP",
+    "votes": 23,
+    "registered_voters": 41027
+  },
+  {
+    "year": 2022,
+    "lga": "ATAKUMOSA EAST",
+    "party": "ADP",
+    "votes": 178,
+    "registered_voters": 41027
+  },
+  {
+    "year": 2022,
+    "lga": "ATAKUMOSA EAST",
+    "party": "SDP",
+    "votes": 14,
+    "registered_voters": 41027
+  },
+  {
+    "year": 2022,
+    "lga": "ATAKUMOSA WEST",
+    "party": "PDP",
+    "votes": 7750,
+    "registered_voters": 36470
+  },
+  {
+    "year": 2022,
+    "lga": "ATAKUMOSA WEST",
+    "party": "APC",
+    "votes": 6601,
+    "registered_voters": 36470
+  },
+  {
+    "year": 2022,
+    "lga": "ATAKUMOSA WEST",
+    "party": "LP",
+    "votes": 13,
+    "registered_voters": 36470
+  },
+  {
+    "year": 2022,
+    "lga": "ATAKUMOSA WEST",
+    "party": "ADP",
+    "votes": 178,
+    "registered_voters": 36470
+  },
+  {
+    "year": 2022,
+    "lga": "ATAKUMOSA WEST",
+    "party": "SDP",
+    "votes": 11,
+    "registered_voters": 36470
+  },
+  {
+    "year": 2022,
+    "lga": "AYEDAADE",
+    "party": "PDP",
+    "votes": 13380,
+    "registered_voters": 67651
+  },
+  {
+    "year": 2022,
+    "lga": "AYEDAADE",
+    "party": "APC",
+    "votes": 14527,
+    "registered_voters": 67651
+  },
+  {
+    "year": 2022,
+    "lga": "AYEDAADE",
+    "party": "LP",
+    "votes": 20,
+    "registered_voters": 67651
+  },
+  {
+    "year": 2022,
+    "lga": "AYEDAADE",
+    "party": "ADP",
+    "votes": 435,
+    "registered_voters": 67651
+  },
+  {
+    "year": 2022,
+    "lga": "AYEDAADE",
+    "party": "SDP",
+    "votes": 10,
+    "registered_voters": 67651
+  },
+  {
+    "year": 2022,
+    "lga": "AYEDIRE",
+    "party": "PDP",
+    "votes": 7402,
+    "registered_voters": 37092
+  },
+  {
+    "year": 2022,
+    "lga": "AYEDIRE",
+    "party": "APC",
+    "votes": 7868,
+    "registered_voters": 37092
+  },
+  {
+    "year": 2022,
+    "lga": "AYEDIRE",
+    "party": "LP",
+    "votes": 7,
+    "registered_voters": 37092
+  },
+  {
+    "year": 2022,
+    "lga": "AYEDIRE",
+    "party": "ADP",
+    "votes": 115,
+    "registered_voters": 37092
+  },
+  {
+    "year": 2022,
+    "lga": "AYEDIRE",
+    "party": "SDP",
+    "votes": 4,
+    "registered_voters": 37092
+  },
+  {
+    "year": 2022,
+    "lga": "BOLUWADURO",
+    "party": "PDP",
+    "votes": 5860,
+    "registered_voters": 24329
+  },
+  {
+    "year": 2022,
+    "lga": "BOLUWADURO",
+    "party": "APC",
+    "votes": 5647,
+    "registered_voters": 24329
+  },
+  {
+    "year": 2022,
+    "lga": "BOLUWADURO",
+    "party": "LP",
+    "votes": 0,
+    "registered_voters": 24329
+  },
+  {
+    "year": 2022,
+    "lga": "BOLUWADURO",
+    "party": "ADP",
+    "votes": 141,
+    "registered_voters": 24329
+  },
+  {
+    "year": 2022,
+    "lga": "BOLUWADURO",
+    "party": "SDP",
+    "votes": 3,
+    "registered_voters": 24329
+  },
+  {
+    "year": 2022,
+    "lga": "BORIPE",
+    "party": "PDP",
+    "votes": 7595,
+    "registered_voters": 69538
+  },
+  {
+    "year": 2022,
+    "lga": "BORIPE",
+    "party": "APC",
+    "votes": 21205,
+    "registered_voters": 69538
+  },
+  {
+    "year": 2022,
+    "lga": "BORIPE",
+    "party": "LP",
+    "votes": 4,
+    "registered_voters": 69538
+  },
+  {
+    "year": 2022,
+    "lga": "BORIPE",
+    "party": "ADP",
+    "votes": 355,
+    "registered_voters": 69538
+  },
+  {
+    "year": 2022,
+    "lga": "BORIPE",
+    "party": "SDP",
+    "votes": 9,
+    "registered_voters": 69538
+  },
+  {
+    "year": 2022,
+    "lga": "EDE NORTH",
+    "party": "PDP",
+    "votes": 23931,
+    "registered_voters": 71750
+  },
+  {
+    "year": 2022,
+    "lga": "EDE NORTH",
+    "party": "APC",
+    "votes": 9603,
+    "registered_voters": 71750
+  },
+  {
+    "year": 2022,
+    "lga": "EDE NORTH",
+    "party": "LP",
+    "votes": 15,
+    "registered_voters": 71750
+  },
+  {
+    "year": 2022,
+    "lga": "EDE NORTH",
+    "party": "ADP",
+    "votes": 267,
+    "registered_voters": 71750
+  },
+  {
+    "year": 2022,
+    "lga": "EDE NORTH",
+    "party": "SDP",
+    "votes": 14,
+    "registered_voters": 71750
+  },
+  {
+    "year": 2022,
+    "lga": "EDE SOUTH",
+    "party": "PDP",
+    "votes": 19438,
+    "registered_voters": 54880
+  },
+  {
+    "year": 2022,
+    "lga": "EDE SOUTH",
+    "party": "APC",
+    "votes": 5704,
+    "registered_voters": 54880
+  },
+  {
+    "year": 2022,
+    "lga": "EDE SOUTH",
+    "party": "LP",
+    "votes": 16,
+    "registered_voters": 54880
+  },
+  {
+    "year": 2022,
+    "lga": "EDE SOUTH",
+    "party": "ADP",
+    "votes": 226,
+    "registered_voters": 54880
+  },
+  {
+    "year": 2022,
+    "lga": "EDE SOUTH",
+    "party": "SDP",
+    "votes": 11,
+    "registered_voters": 54880
+  },
+  {
+    "year": 2022,
+    "lga": "EGBEDORE",
+    "party": "PDP",
+    "votes": 13230,
+    "registered_voters": 53153
+  },
+  {
+    "year": 2022,
+    "lga": "EGBEDORE",
+    "party": "APC",
+    "votes": 9228,
+    "registered_voters": 53153
+  },
+  {
+    "year": 2022,
+    "lga": "EGBEDORE",
+    "party": "LP",
+    "votes": 41,
+    "registered_voters": 53153
+  },
+  {
+    "year": 2022,
+    "lga": "EGBEDORE",
+    "party": "ADP",
+    "votes": 0,
+    "registered_voters": 53153
+  },
+  {
+    "year": 2022,
+    "lga": "EGBEDORE",
+    "party": "SDP",
+    "votes": 22,
+    "registered_voters": 53153
+  },
+  {
+    "year": 2022,
+    "lga": "EJIGBO",
+    "party": "PDP",
+    "votes": 18065,
+    "registered_voters": 73750
+  },
+  {
+    "year": 2022,
+    "lga": "EJIGBO",
+    "party": "APC",
+    "votes": 14355,
+    "registered_voters": 73750
+  },
+  {
+    "year": 2022,
+    "lga": "EJIGBO",
+    "party": "LP",
+    "votes": 30,
+    "registered_voters": 73750
+  },
+  {
+    "year": 2022,
+    "lga": "EJIGBO",
+    "party": "ADP",
+    "votes": 282,
+    "registered_voters": 73750
+  },
+  {
+    "year": 2022,
+    "lga": "EJIGBO",
+    "party": "SDP",
+    "votes": 17,
+    "registered_voters": 73750
+  },
+  {
+    "year": 2022,
+    "lga": "IFE CENTRAL",
+    "party": "PDP",
+    "votes": 13532,
+    "registered_voters": 113232
+  },
+  {
+    "year": 2022,
+    "lga": "IFE CENTRAL",
+    "party": "APC",
+    "votes": 17880,
+    "registered_voters": 113232
+  },
+  {
+    "year": 2022,
+    "lga": "IFE CENTRAL",
+    "party": "LP",
+    "votes": 134,
+    "registered_voters": 113232
+  },
+  {
+    "year": 2022,
+    "lga": "IFE CENTRAL",
+    "party": "ADP",
+    "votes": 374,
+    "registered_voters": 113232
+  },
+  {
+    "year": 2022,
+    "lga": "IFE CENTRAL",
+    "party": "SDP",
+    "votes": 50,
+    "registered_voters": 113232
+  },
+  {
+    "year": 2022,
+    "lga": "IFE EAST",
+    "party": "PDP",
+    "votes": 18071,
+    "registered_voters": 114404
+  },
+  {
+    "year": 2022,
+    "lga": "IFE EAST",
+    "party": "APC",
+    "votes": 19353,
+    "registered_voters": 114404
+  },
+  {
+    "year": 2022,
+    "lga": "IFE EAST",
+    "party": "LP",
+    "votes": 0,
+    "registered_voters": 114404
+  },
+  {
+    "year": 2022,
+    "lga": "IFE EAST",
+    "party": "ADP",
+    "votes": 0,
+    "registered_voters": 114404
+  },
+  {
+    "year": 2022,
+    "lga": "IFE EAST",
+    "party": "SDP",
+    "votes": 0,
+    "registered_voters": 114404
+  },
+  {
+    "year": 2022,
+    "lga": "IFE NORTH",
+    "party": "PDP",
+    "votes": 10359,
+    "registered_voters": 58674
+  },
+  {
+    "year": 2022,
+    "lga": "IFE NORTH",
+    "party": "APC",
+    "votes": 9964,
+    "registered_voters": 58674
+  },
+  {
+    "year": 2022,
+    "lga": "IFE NORTH",
+    "party": "LP",
+    "votes": 4,
+    "registered_voters": 58674
+  },
+  {
+    "year": 2022,
+    "lga": "IFE NORTH",
+    "party": "ADP",
+    "votes": 341,
+    "registered_voters": 58674
+  },
+  {
+    "year": 2022,
+    "lga": "IFE NORTH",
+    "party": "SDP",
+    "votes": 9,
+    "registered_voters": 58674
+  },
+  {
+    "year": 2022,
+    "lga": "IFE SOUTH",
+    "party": "PDP",
+    "votes": 9116,
+    "registered_voters": 56706
+  },
+  {
+    "year": 2022,
+    "lga": "IFE SOUTH",
+    "party": "APC",
+    "votes": 12481,
+    "registered_voters": 56706
+  },
+  {
+    "year": 2022,
+    "lga": "IFE SOUTH",
+    "party": "LP",
+    "votes": 28,
+    "registered_voters": 56706
+  },
+  {
+    "year": 2022,
+    "lga": "IFE SOUTH",
+    "party": "ADP",
+    "votes": 345,
+    "registered_voters": 56706
+  },
+  {
+    "year": 2022,
+    "lga": "IFE SOUTH",
+    "party": "SDP",
+    "votes": 14,
+    "registered_voters": 56706
+  },
+  {
+    "year": 2022,
+    "lga": "IFEDAYO",
+    "party": "PDP",
+    "votes": 4730,
+    "registered_voters": 19598
+  },
+  {
+    "year": 2022,
+    "lga": "IFEDAYO",
+    "party": "APC",
+    "votes": 5016,
+    "registered_voters": 19598
+  },
+  {
+    "year": 2022,
+    "lga": "IFEDAYO",
+    "party": "LP",
+    "votes": 1,
+    "registered_voters": 19598
+  },
+  {
+    "year": 2022,
+    "lga": "IFEDAYO",
+    "party": "ADP",
+    "votes": 0,
+    "registered_voters": 19598
+  },
+  {
+    "year": 2022,
+    "lga": "IFEDAYO",
+    "party": "SDP",
+    "votes": 0,
+    "registered_voters": 19598
+  },
+  {
+    "year": 2022,
+    "lga": "IFELODUN",
+    "party": "PDP",
+    "votes": 17107,
+    "registered_voters": 80021
+  },
+  {
+    "year": 2022,
+    "lga": "IFELODUN",
+    "party": "APC",
+    "votes": 16068,
+    "registered_voters": 80021
+  },
+  {
+    "year": 2022,
+    "lga": "IFELODUN",
+    "party": "LP",
+    "votes": 18,
+    "registered_voters": 80021
+  },
+  {
+    "year": 2022,
+    "lga": "IFELODUN",
+    "party": "ADP",
+    "votes": 487,
+    "registered_voters": 80021
+  },
+  {
+    "year": 2022,
+    "lga": "IFELODUN",
+    "party": "SDP",
+    "votes": 12,
+    "registered_voters": 80021
+  },
+  {
+    "year": 2022,
+    "lga": "ILA",
+    "party": "PDP",
+    "votes": 13036,
+    "registered_voters": 46623
+  },
+  {
+    "year": 2022,
+    "lga": "ILA",
+    "party": "APC",
+    "votes": 11163,
+    "registered_voters": 46623
+  },
+  {
+    "year": 2022,
+    "lga": "ILA",
+    "party": "LP",
+    "votes": 6,
+    "registered_voters": 46623
+  },
+  {
+    "year": 2022,
+    "lga": "ILA",
+    "party": "ADP",
+    "votes": 188,
+    "registered_voters": 46623
+  },
+  {
+    "year": 2022,
+    "lga": "ILA",
+    "party": "SDP",
+    "votes": 9,
+    "registered_voters": 46623
+  },
+  {
+    "year": 2022,
+    "lga": "ILESA EAST",
+    "party": "PDP",
+    "votes": 10969,
+    "registered_voters": 73440
+  },
+  {
+    "year": 2022,
+    "lga": "ILESA EAST",
+    "party": "APC",
+    "votes": 13452,
+    "registered_voters": 73440
+  },
+  {
+    "year": 2022,
+    "lga": "ILESA EAST",
+    "party": "LP",
+    "votes": 33,
+    "registered_voters": 73440
+  },
+  {
+    "year": 2022,
+    "lga": "ILESA EAST",
+    "party": "ADP",
+    "votes": 402,
+    "registered_voters": 73440
+  },
+  {
+    "year": 2022,
+    "lga": "ILESA EAST",
+    "party": "SDP",
+    "votes": 32,
+    "registered_voters": 73440
+  },
+  {
+    "year": 2022,
+    "lga": "ILESA WEST",
+    "party": "PDP",
+    "votes": 13769,
+    "registered_voters": 71001
+  },
+  {
+    "year": 2022,
+    "lga": "ILESA WEST",
+    "party": "APC",
+    "votes": 10777,
+    "registered_voters": 71001
+  },
+  {
+    "year": 2022,
+    "lga": "ILESA WEST",
+    "party": "LP",
+    "votes": 40,
+    "registered_voters": 71001
+  },
+  {
+    "year": 2022,
+    "lga": "ILESA WEST",
+    "party": "ADP",
+    "votes": 407,
+    "registered_voters": 71001
+  },
+  {
+    "year": 2022,
+    "lga": "ILESA WEST",
+    "party": "SDP",
+    "votes": 21,
+    "registered_voters": 71001
+  },
+  {
+    "year": 2022,
+    "lga": "IREPODUN",
+    "party": "PDP",
+    "votes": 14369,
+    "registered_voters": 58632
+  },
+  {
+    "year": 2022,
+    "lga": "IREPODUN",
+    "party": "APC",
+    "votes": 12122,
+    "registered_voters": 58632
+  },
+  {
+    "year": 2022,
+    "lga": "IREPODUN",
+    "party": "LP",
+    "votes": 1886,
+    "registered_voters": 58632
+  },
+  {
+    "year": 2022,
+    "lga": "IREPODUN",
+    "party": "ADP",
+    "votes": 0,
+    "registered_voters": 58632
+  },
+  {
+    "year": 2022,
+    "lga": "IREPODUN",
+    "party": "SDP",
+    "votes": 0,
+    "registered_voters": 58632
+  },
+  {
+    "year": 2022,
+    "lga": "IREWOLE",
+    "party": "PDP",
+    "votes": 14216,
+    "registered_voters": 74268
+  },
+  {
+    "year": 2022,
+    "lga": "IREWOLE",
+    "party": "APC",
+    "votes": 18198,
+    "registered_voters": 74268
+  },
+  {
+    "year": 2022,
+    "lga": "IREWOLE",
+    "party": "LP",
+    "votes": 17,
+    "registered_voters": 74268
+  },
+  {
+    "year": 2022,
+    "lga": "IREWOLE",
+    "party": "ADP",
+    "votes": 0,
+    "registered_voters": 74268
+  },
+  {
+    "year": 2022,
+    "lga": "IREWOLE",
+    "party": "SDP",
+    "votes": 0,
+    "registered_voters": 74268
+  },
+  {
+    "year": 2022,
+    "lga": "ISOKAN",
+    "party": "PDP",
+    "votes": 10777,
+    "registered_voters": 53287
+  },
+  {
+    "year": 2022,
+    "lga": "ISOKAN",
+    "party": "APC",
+    "votes": 10833,
+    "registered_voters": 53287
+  },
+  {
+    "year": 2022,
+    "lga": "ISOKAN",
+    "party": "LP",
+    "votes": 17,
+    "registered_voters": 53287
+  },
+  {
+    "year": 2022,
+    "lga": "ISOKAN",
+    "party": "ADP",
+    "votes": 337,
+    "registered_voters": 53287
+  },
+  {
+    "year": 2022,
+    "lga": "ISOKAN",
+    "party": "SDP",
+    "votes": 8,
+    "registered_voters": 53287
+  },
+  {
+    "year": 2022,
+    "lga": "IWO",
+    "party": "PDP",
+    "votes": 16914,
+    "registered_voters": 90051
+  },
+  {
+    "year": 2022,
+    "lga": "IWO",
+    "party": "APC",
+    "votes": 17421,
+    "registered_voters": 90051
+  },
+  {
+    "year": 2022,
+    "lga": "IWO",
+    "party": "LP",
+    "votes": 14,
+    "registered_voters": 90051
+  },
+  {
+    "year": 2022,
+    "lga": "IWO",
+    "party": "ADP",
+    "votes": 0,
+    "registered_voters": 90051
+  },
+  {
+    "year": 2022,
+    "lga": "IWO",
+    "party": "SDP",
+    "votes": 0,
+    "registered_voters": 90051
+  },
+  {
+    "year": 2022,
+    "lga": "OBOKUN",
+    "party": "PDP",
+    "votes": 13575,
+    "registered_voters": 53267
+  },
+  {
+    "year": 2022,
+    "lga": "OBOKUN",
+    "party": "APC",
+    "votes": 9727,
+    "registered_voters": 53267
+  },
+  {
+    "year": 2022,
+    "lga": "OBOKUN",
+    "party": "LP",
+    "votes": 11,
+    "registered_voters": 53267
+  },
+  {
+    "year": 2022,
+    "lga": "OBOKUN",
+    "party": "ADP",
+    "votes": 0,
+    "registered_voters": 53267
+  },
+  {
+    "year": 2022,
+    "lga": "OBOKUN",
+    "party": "SDP",
+    "votes": 0,
+    "registered_voters": 53267
+  },
+  {
+    "year": 2022,
+    "lga": "ODO OTIN",
+    "party": "PDP",
+    "votes": 14003,
+    "registered_voters": 66866
+  },
+  {
+    "year": 2022,
+    "lga": "ODO OTIN",
+    "party": "APC",
+    "votes": 13482,
+    "registered_voters": 66866
+  },
+  {
+    "year": 2022,
+    "lga": "ODO OTIN",
+    "party": "LP",
+    "votes": 19,
+    "registered_voters": 66866
+  },
+  {
+    "year": 2022,
+    "lga": "ODO OTIN",
+    "party": "ADP",
+    "votes": 0,
+    "registered_voters": 66866
+  },
+  {
+    "year": 2022,
+    "lga": "ODO OTIN",
+    "party": "SDP",
+    "votes": 0,
+    "registered_voters": 66866
+  },
+  {
+    "year": 2022,
+    "lga": "OLA OLUWA",
+    "party": "PDP",
+    "votes": 7205,
+    "registered_voters": 37149
+  },
+  {
+    "year": 2022,
+    "lga": "OLA OLUWA",
+    "party": "APC",
+    "votes": 9123,
+    "registered_voters": 37149
+  },
+  {
+    "year": 2022,
+    "lga": "OLA OLUWA",
+    "party": "LP",
+    "votes": 12,
+    "registered_voters": 37149
+  },
+  {
+    "year": 2022,
+    "lga": "OLAOLUWA",
+    "party": "ADP",
+    "votes": 0,
+    "registered_voters": 37149
+  },
+  {
+    "year": 2022,
+    "lga": "OLA OLUWA",
+    "party": "SDP",
+    "votes": 0,
+    "registered_voters": 37149
+  },
+  {
+    "year": 2022,
+    "lga": "OLORUNDA",
+    "party": "PDP",
+    "votes": 21350,
+    "registered_voters": 104700
+  },
+  {
+    "year": 2022,
+    "lga": "OLORUNDA",
+    "party": "APC",
+    "votes": 18709,
+    "registered_voters": 104700
+  },
+  {
+    "year": 2022,
+    "lga": "OLORUNDA",
+    "party": "LP",
+    "votes": 63,
+    "registered_voters": 104700
+  },
+  {
+    "year": 2022,
+    "lga": "OLORUNDA",
+    "party": "ADP",
+    "votes": 460,
+    "registered_voters": 104700
+  },
+  {
+    "year": 2022,
+    "lga": "OLORUNDA",
+    "party": "SDP",
+    "votes": 46,
+    "registered_voters": 104700
+  },
+  {
+    "year": 2022,
+    "lga": "ORIADE",
+    "party": "PDP",
+    "votes": 15940,
+    "registered_voters": 69651
+  },
+  {
+    "year": 2022,
+    "lga": "ORIADE",
+    "party": "APC",
+    "votes": 14189,
+    "registered_voters": 69651
+  },
+  {
+    "year": 2022,
+    "lga": "ORIADE",
+    "party": "LP",
+    "votes": 24,
+    "registered_voters": 69651
+  },
+  {
+    "year": 2022,
+    "lga": "ORIADE",
+    "party": "ADP",
+    "votes": 0,
+    "registered_voters": 69651
+  },
+  {
+    "year": 2022,
+    "lga": "ORIADE",
+    "party": "SDP",
+    "votes": 0,
+    "registered_voters": 69651
+  },
+  {
+    "year": 2022,
+    "lga": "OROLU",
+    "party": "PDP",
+    "votes": 10282,
+    "registered_voters": 39653
+  },
+  {
+    "year": 2022,
+    "lga": "OROLU",
+    "party": "APC",
+    "votes": 9928,
+    "registered_voters": 39653
+  },
+  {
+    "year": 2022,
+    "lga": "OROLU",
+    "party": "LP",
+    "votes": 32,
+    "registered_voters": 39653
+  },
+  {
+    "year": 2022,
+    "lga": "OROLU",
+    "party": "ADP",
+    "votes": 271,
+    "registered_voters": 39653
+  },
+  {
+    "year": 2022,
+    "lga": "OROLU",
+    "party": "SDP",
+    "votes": 9,
+    "registered_voters": 39653
+  },
+  {
+    "year": 2022,
+    "lga": "OSOGBO",
+    "party": "PDP",
+    "votes": 30401,
+    "registered_voters": 142459
+  },
+  {
+    "year": 2022,
+    "lga": "OSOGBO",
+    "party": "APC",
+    "votes": 22952,
+    "registered_voters": 142459
+  },
+  {
+    "year": 2022,
+    "lga": "OSOGBO",
+    "party": "LP",
+    "votes": 79,
+    "registered_voters": 142459
+  },
+  {
+    "year": 2022,
+    "lga": "OSOGBO",
+    "party": "ADP",
+    "votes": 617,
+    "registered_voters": 142459
+  },
+  {
+    "year": 2022,
+    "lga": "OSOGBO",
+    "party": "SDP",
+    "votes": 62,
+    "registered_voters": 142459
+  }
+]
