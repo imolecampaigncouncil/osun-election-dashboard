@@ -503,7 +503,7 @@ console.log(predictionTable);
             <p>Battleground LGAs: {battlegroundCount}</p>
 
             <p style={{ marginTop: "10px", color: "#555" }}>
-              {leadingParty === "PDP" &&
+              {leadingParty === "ACCORD" &&
                 "ACCORD leads. Maintain dominance in strongholds."}
               {leadingParty === "APC" &&
                 "APC must flip battleground LGAs."}
